@@ -1,0 +1,5 @@
+model,model_family,accuracy,macro_f1,recall_intrusion,f1_intrusion
+Logistic Regression,linear,1.0,1.0,1.0,1.0
+Linear SVM,linear,1.0,1.0,1.0,1.0
+Random Forest,non-linear,1.0,1.0,1.0,1.0
+Gradient Boosting,non-linear,1.0,1.0,1.0,1.0

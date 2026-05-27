@@ -1,0 +1,5 @@
+subgroup_col,fpr_gap,fnr_gap,verdict
+user_role,0.0,0.0,FAIR
+device_type,0.0,0.0,FAIR
+protocol,0.0,0.0,FAIR
+activity_type,0.0,0.0,FAIR

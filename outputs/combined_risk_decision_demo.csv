@@ -1,0 +1,7 @@
+url,url_prediction,url_label,lms_prediction,lms_label,final_decision
+https://elearning.university.ac.id/course/view.php?id=123,1,malicious,0,normal,MEDIUM-HIGH RISK: malicious URL detected before LMS intrusion
+https://sso.university.ac.id/login,1,malicious,1,intrusion,HIGH RISK: malicious URL dan LMS intrusion terdeteksi bersamaan
+https://student.university.ac.id/krs,1,malicious,0,normal,MEDIUM-HIGH RISK: malicious URL detected before LMS intrusion
+https://sso-university-login.example.com/verify,1,malicious,1,intrusion,HIGH RISK: malicious URL dan LMS intrusion terdeteksi bersamaan
+https://elearning-university-reset.example.com/password,1,malicious,1,intrusion,HIGH RISK: malicious URL dan LMS intrusion terdeteksi bersamaan
+http://login-akademik-secure.example.com/update-account,1,malicious,1,intrusion,HIGH RISK: malicious URL dan LMS intrusion terdeteksi bersamaan

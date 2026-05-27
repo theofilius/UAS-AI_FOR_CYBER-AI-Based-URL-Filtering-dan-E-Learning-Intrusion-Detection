@@ -1,0 +1,15 @@
+subgroup_col,subgroup_value,n,accuracy,recall_intrusion,fpr,fnr
+user_role,admin,42,1.0,1.0,0.0,0.0
+user_role,student,426,1.0,1.0,0.0,0.0
+user_role,tutor,132,1.0,1.0,0.0,0.0
+device_type,desktop,278,1.0,1.0,0.0,0.0
+device_type,mobile,258,1.0,1.0,0.0,0.0
+device_type,tablet,64,1.0,1.0,0.0,0.0
+protocol,HTTP,287,1.0,1.0,0.0,0.0
+protocol,HTTPS,313,1.0,1.0,0.0,0.0
+activity_type,download,108,1.0,1.0,0.0,0.0
+activity_type,login,95,1.0,1.0,0.0,0.0
+activity_type,logout,90,1.0,1.0,0.0,0.0
+activity_type,message,93,1.0,1.0,0.0,0.0
+activity_type,upload,106,1.0,1.0,0.0,0.0
+activity_type,video_stream,108,1.0,1.0,0.0,0.0

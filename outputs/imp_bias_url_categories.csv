@@ -1,0 +1,5 @@
+url_type,n,metric,rate
+benign,6000,false_positive_rate,0.026833333333333334
+defacement,2712,recall (TPR),0.9988938053097345
+malware,633,recall (TPR),0.9873617693522907
+phishing,2655,recall (TPR),0.9032015065913371

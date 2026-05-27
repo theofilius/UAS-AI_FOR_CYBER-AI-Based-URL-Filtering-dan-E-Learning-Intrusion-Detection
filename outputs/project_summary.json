@@ -1,0 +1,47 @@
+{
+  "project_title": "AI-Based URL Filtering dan E-Learning Intrusion Detection",
+  "project_scope": "Mitigasi intelligent phishing pada sistem e-learning universitas (LMS/SSO) melalui layered defense berbasis AI/ML.",
+  "main_dataset": {
+    "file": "e_learning_intrusion_dataset_v3.csv",
+    "rows": 3000,
+    "columns": 21,
+    "target": "is_intrusion",
+    "best_model": "Logistic Regression",
+    "best_model_metrics": {
+      "model": "Logistic Regression",
+      "accuracy": 1.0,
+      "precision_intrusion": 1.0,
+      "recall_intrusion": 1.0,
+      "f1_intrusion": 1.0,
+      "macro_f1": 1.0,
+      "false_negative_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "tn": 300,
+      "fp": 0,
+      "fn": 0,
+      "tp": 300
+    }
+  },
+  "additional_dataset": {
+    "file": "malicious_phish.csv",
+    "rows_original": 651191,
+    "rows_used_after_sampling": 60000,
+    "target": "label_binary (benign=0, malicious=1)",
+    "best_model": "Linear SVM",
+    "best_model_metrics": {
+      "model": "Linear SVM",
+      "accuracy": 0.96425,
+      "precision_malicious": 0.9726794502,
+      "recall_malicious": 0.9553333333,
+      "f1_malicious": 0.9639283612,
+      "macro_f1": 0.9642471574,
+      "false_negative_rate": 0.0446666667,
+      "false_positive_rate": 0.0268333333,
+      "tn": 5839,
+      "fp": 161,
+      "fn": 268,
+      "tp": 5732
+    }
+  },
+  "integration_method": "Decision layer: output model URL filtering (Layer 1) dan output model intrusion detection (Layer 2) digabungkan oleh fungsi final_security_decision() untuk menghasilkan final risk decision (Layer 3). Kedua dataset TIDAK digabung mentah."
+}

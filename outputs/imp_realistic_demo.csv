@@ -1,0 +1,7 @@
+url,url_label_pred,url_risk,lms_label_pred,lms_risk,combined_score,risk_band,final_decision
+en.wikipedia.org/wiki/2005_Canadian_Grand_Prix,benign,0.1708,normal,0.0021,0.0865,LOW,LOW RISK: tidak ada indikasi ancaman
+telcoreport.com/Distlinks/Canada.htm,benign,0.2478,intrusion,1.0,0.6239,MEDIUM,MEDIUM-HIGH RISK: suspicious LMS activity detected
+csmonitor.com/The-Culture/Movies/2010/1203/Jim-Carrey-in-I-Love-You-Phillip-Morris-movie-review,benign,0.1083,intrusion,0.9998,0.5541,MEDIUM,MEDIUM-HIGH RISK: suspicious LMS activity detected
+http://www.crown-home.cn/8908837415/53267548824646/,malicious,0.9525,normal,0.0003,0.4764,MEDIUM,MEDIUM-HIGH RISK: malicious URL detected before LMS intrusion
+http://halalreturns.com/index.php?option=com_content&view=archive&year=2009&month=02,malicious,0.8811,intrusion,0.9742,0.9277,HIGH,HIGH RISK: malicious URL dan LMS intrusion terdeteksi bersamaan
+http://tanzaniawerkgroeptilburg.nl/en/component/mailto/index.html?tmpl=component&link=d2f5aef533f4b36ff36888af761d76bb26383815,malicious,0.8932,normal,0.0001,0.4466,MEDIUM,MEDIUM-HIGH RISK: malicious URL detected before LMS intrusion

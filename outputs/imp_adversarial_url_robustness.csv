@@ -1,0 +1,8 @@
+perturbation,n_samples,detection_rate,bypass_rate
+(baseline),200,0.955,0.04500000000000004
+case_flip,200,0.955,0.04500000000000004
+url_encode_dots,200,0.86,0.14
+replace_dots_with_dashes,200,0.87,0.13
+append_benign_path,200,0.88,0.12
+homoglyph_substitution,200,0.95,0.050000000000000044
+double_slashes,200,0.955,0.04500000000000004
